@@ -17,8 +17,8 @@ function App() {
         </div>
         <div>
           <h1>Este es mi primer proyecto en Vercel</h1>
-          <p>Esta versión incluye un monton de nuevas funcionalidades</p>
-          <p style={{color:"green"}}>El error fue corregido</p>
+          <p>Esta versión incluye un monton de nuevas funcionalidades sobre la rama DEVELOP</p>
+          <p style={{color:"green"}}>Estamos en DEVELOP</p>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
